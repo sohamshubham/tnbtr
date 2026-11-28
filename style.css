@@ -838,3 +838,25 @@ footer{
 
 }
 
+/*Back Button*/
+
+.back-navigation {
+    padding: 15px 20px;
+}
+
+.back-btn {
+    background: #174a83;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #0d315a;
+    transform: translateX(-3px);
+}
