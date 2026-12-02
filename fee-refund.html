@@ -17,23 +17,6 @@
 
 <body>
 
-<div class="back-navigation">
-    <button onclick="goBack()" class="back-btn">
-        ← Back
-    </button>
-</div>
-
-<script>
-function goBack() {
-    if (window.history.length > 1) {
-        window.history.back();
-    } else {
-        window.location.href = "index.html";
-    }
-}
-</script>
-
-
 <header>
 
     <img src="soham.jpg" alt="Logo" class="profile-pic">
@@ -52,7 +35,22 @@ function goBack() {
     It is not affiliated with the college or university.
 </div>
 
+<div class="back-navigation">
+    <button onclick="goBack()" class="back-btn">
+        ← Back
+    </button>
+</div>
 
+<script>
+function goBack() {
+    if (window.history.length > 1) {
+        window.history.back();
+    } else {
+        window.location.href = "index.html";
+    }
+}
+</script>
+    
 <section class="fee-page">
 
     <div class="fee-page-header">
