@@ -1,26 +1,5 @@
 [
   {
-        "course": "Bachelor of Science Sem- 5 (2023-27)",
-        "session": "2023-2027",
-        "semester": "Semester 5",
-        "date": "04 Nov 2026",
-        "pdf": "./2023_27bsc_sem5.pdf"
-    },
-   {
-        "course": "Bachelor of Arts Sem- 5 VOLUME:- 2 (2023-27)",
-        "session": "2023-2027 VOLUME:- 2",
-        "semester": "Semester 5",
-        "date": "25 Nov 2026",
-        "pdf": "./2023_2ba_sem5_2.pdf"
-    },
-   {
-        "course": "Bachelor of Arts Sem- 5 VOLUME:- 1 (2023-27)",
-        "session": "2023-2027 VOLUME:- 1",
-        "semester": "Semester 5",
-        "date": "25 Nov 2026",
-        "pdf": "./2023_27ba_sem5.pdf"
-    },
-   {
         "course": "Bachelor of Arts Sem- 3 VOLUME:- 1 (2024-28)",
         "session": "2024-2028 VOLUME:- 1",
         "semester": "Semester 3",
