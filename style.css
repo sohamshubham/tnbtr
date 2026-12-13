@@ -874,5 +874,60 @@ footer p {
     }
 }
 
+.forgot-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.forgot-modal-content {
+    position: relative;
+    background: #ffffff;
+    width: 100%;
+    max-width: 1000px;
+    height: 90vh;
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.forgot-modal-content h2 {
+    margin: 5px 45px 12px 5px;
+    font-size: 20px;
+}
+
+.forgot-modal-content iframe {
+    width: 100%;
+    height: calc(100% - 55px);
+    border: none;
+    display: block;
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    z-index: 5;
+    border: none;
+    background: #e53935;
+    color: white;
+    font-size: 20px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media(max-width: 600px) {
+    .forgot-modal-content {
+        height: 95vh;
+        padding: 10px;
+    }
+}
+
    
 }
