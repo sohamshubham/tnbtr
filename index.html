@@ -18,6 +18,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
+<div id="forgotModal" class="forgot-modal">
+    <div class="forgot-modal-content">
+        <button class="close-modal"
+                onclick="closeForgotPassword()">✕</button>
+
+        <h2>Student Password Recovery</h2>
+
+        <iframe
+            src="https://tnbcollege.sonecyber.co.in/student/forgot"
+            title="Official Password Recovery">
+        </iframe>
+    </div>
+</div>
+
+<script>
+function openForgotPassword() {
+    document.getElementById("forgotModal").style.display = "flex";
+}
+
+function closeForgotPassword() {
+    document.getElementById("forgotModal").style.display = "none";
+}
+</script>
+
+    
 <body>
 
 <!-- HEADER -->
@@ -122,21 +147,14 @@
             <span class="service-arrow">→</span>
         </a>
 
-            <a href="https://tnbcollege.sonecyber.co.in/student/forgot"
-               class="service-card"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    <div class="service-icon">🔐</div>
-
-                    <div class="service-text">
-                    <h3>Forgot Password</h3>
-                    <p>Recover your T.N.B COLLEGE student login account</p>
-                    </div>
-
-                <span class="service-arrow">→</span>
-        </a>
-
+<div class="service-card" onclick="openForgotPassword()">
+    <div class="service-icon">🔐</div>
+    <div class="service-text">
+        <h3>Forgot Password</h3>
+        <p>Student Portal Password Recovery</p>
+    </div>
+    <span class="service-arrow">→</span>
+</div>
         
     </div>
 
