@@ -1,9 +1,9 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="google-site-verification" content="26CsF7-pyEKpXPNMSekf77Kx4LJChlEJf9LL1_f9uGc">
+    <meta name="google-site-verification" content="26CsF7-pyEKpXPNMSekf77Kx4LJChlEJf9LL1_f9uGc" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>T.N.B. College Campus Update</title>
@@ -17,28 +17,8 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
-
+   
 <body>
-
-<!-- FORGOT PASSWORD MODAL -->
-<div id="forgotModal" class="forgot-modal" style="display: none;">
-
-    <div class="forgot-modal-content">
-
-        <button type="button"
-                class="close-modal"
-                onclick="closeForgotPassword()">✕</button>
-
-        <h2>Student Password Recovery</h2>
-
-        <iframe
-            src="https://tnbcollege.sonecyber.co.in/student/forgot"
-            title="Official Password Recovery">
-        </iframe>
-
-    </div>
-
-</div>
 
 <!-- HEADER -->
 <header id="home">
@@ -142,23 +122,22 @@
             <span class="service-arrow">→</span>
         </a>
 
-        <!-- FORGOT PASSWORD BUTTON -->
-        <button type="button"
-                class="service-card forgot-service-card"
-                onclick="openForgotPassword()">
 
-            <div class="service-icon">🔐</div>
+<a href="https://tnbcollege.sonecyber.co.in/student/forgot"
+   class="service-card"
+   target="_blank"
+   rel="noopener noreferrer">
 
-            <div class="service-text">
-                <h3>Forgot Password</h3>
-                <p>Student Portal Password Recovery</p>
-            </div>
+    <div class="service-icon">🔐</div>
 
-            <span class="service-arrow">→</span>
-
-        </button>
-
+    <div class="service-text">
+        <h3>Forgot Password</h3>
+        <p>Recover your Student Portal account</p>
     </div>
+
+    <span class="service-arrow">→</span>
+</a>
+
 
 </section>
 
@@ -267,33 +246,7 @@
 
 </footer>
 
-<!-- MAIN JAVASCRIPT -->
-<script>
-function openForgotPassword() {
-    document.getElementById("forgotModal").style.display = "flex";
-}
-
-function closeForgotPassword() {
-    document.getElementById("forgotModal").style.display = "none";
-}
-
-// Close modal when clicking outside the content
-document.getElementById("forgotModal").addEventListener("click", function(event) {
-    if (event.target === this) {
-        closeForgotPassword();
-    }
-});
-
-// Close modal with Escape key
-document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-        closeForgotPassword();
-    }
-});
-</script>
-
 <script src="script.js"></script>
 
 </body>
 </html>
-```
