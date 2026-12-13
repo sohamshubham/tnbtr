@@ -1,862 +1,786 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Poppins', sans-serif;
+
+/* =================================
+   T.N.B. COLLEGE CAMPUS UPDATE
+   PROFESSIONAL WEBSITE DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    background:linear-gradient(135deg,#eef5ff,#dfefff,#f8fbff);
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
 }
 
-/* ================================
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #263445;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =================================
    HEADER
-================================ */
+================================= */
 
-header{
-    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
-    color:#fff;
-    padding:20px 30px;
-    display:flex;
-    align-items:center;
-    justify-content:flex-start;
-    gap:20px;
-    box-shadow:0 5px 15px rgba(0,0,0,.25);
+header {
+    background: linear-gradient(135deg, #123B5D, #1E5578);
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
 }
 
-.profile-pic{
-    width:80px;
-    height:80px;
-    border-radius:50%;
-    object-fit:cover;
-    border:3px solid #fff;
+.profile-pic {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
 }
 
-.header-text{
-    flex:1;
-    text-align:center;
+.header-text {
+    text-align: center;
 }
 
-.header-text h1{
-    font-size:32px;
-    margin:0;
+.title {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
-.subtitle{
-    margin-top:8px;
-    font-size:16px;
+.subtitle {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #DCEBFA;
+    margin-top: 3px;
+    font-weight: 600;
 }
 
-header h1{
-    font-size:32px;
+/* =================================
+   NAVIGATION
+================================= */
+
+.main-nav {
+    background: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    position: relative;
+    z-index: 10;
 }
 
-.subtitle{
-    margin-top:8px;
-    font-size:16px;
+.main-nav a {
+    color: #123B5D;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-
-/* ================================
-   NOTICE
-================================ */
-
-.notice{
-    width:90%;
-    max-width:1100px;
-    margin:20px auto;
-    background:linear-gradient(90deg,#fff7d6,#ffe9a8);
-    color:#7a5600;
-    padding:18px;
-    border-left:6px solid #ff9800;
-    border-radius:12px;
-    box-shadow:0 5px 15px rgba(0,0,0,.08);
+.main-nav a:hover {
+    color: #2563EB;
 }
 
+/* =================================
+   MAIN CONTENT
+================================= */
 
-/* ================================
+main {
+    width: 92%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    background: linear-gradient(135deg, #DBEAFE, #EFF6FF);
+    padding: 45px 35px;
+    margin: 30px 0 20px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #D5E5F8;
+}
+
+.hero-label {
+    display: inline-block;
+    background: #DBEAFE;
+    color: #1D4ED8;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #123B5D;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #526477;
+    font-size: 14px;
+}
+
+/* =================================
    SEARCH
-================================ */
+================================= */
 
-.search-box{
-    width:90%;
-    max-width:1100px;
-    margin:20px auto;
+.search-box {
+    max-width: 650px;
+    margin: 25px auto 0;
 }
 
-.search-box input{
-    width:100%;
-    padding:15px;
-    font-size:16px;
-    border:none;
-    border-radius:12px;
-    outline:none;
-    background:#fff;
-    box-shadow:0 5px 15px rgba(0,0,0,.1);
+.search-box input {
+    width: 100%;
+    padding: 16px 20px;
+    background: white;
+    border: 1px solid #DCE5EF;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
 }
 
-.search-box input:focus{
-    box-shadow:0 0 0 4px rgba(0,123,255,.2);
+.search-box input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 4px rgba(37,99,235,0.12);
 }
 
+/* =================================
+   DISCLAIMER
+================================= */
 
-/* ================================
+.notice {
+    background: #FFF7DF;
+    color: #795800;
+    border-left: 5px solid #E9A525;
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin: 20px 0 35px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+.section-heading {
+    color: #123B5D;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+    padding-left: 14px;
+    border-left: 5px solid #2563EB;
+}
+
+.section-description {
+    color: #64748B;
+    font-size: 13px;
+    margin-top: -12px;
+    margin-bottom: 22px;
+}
+
+/* =================================
+   STUDENT SERVICES
+================================= */
+
+.services-section,
+.featured-section,
+.records-section {
+    margin: 35px 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.service-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #E5EAF0;
+    border-left: 5px solid #2563EB;
+    color: #263445;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.13);
+    border-left-color: #0F766E;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    background: #EFF6FF;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+}
+
+.service-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.service-text h3 {
+    color: #123B5D;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.service-text p {
+    color: #64748B;
+    font-size: 12px;
+}
+
+.service-arrow {
+    font-size: 26px;
+    color: #2563EB;
+    font-weight: 700;
+}
+
+/* WhatsApp Services */
+
+.whatsapp-service {
+    border-left-color: #16A34A;
+}
+
+.whatsapp-service .service-icon {
+    background: #E8F9EF;
+}
+
+.whatsapp-service .service-arrow {
+    color: #16A34A;
+}
+
+/* =================================
+   FEATURED RECORD
+================================= */
+
+.featured-section {
+    margin-top: 40px;
+}
+
+.featured-card {
+    border-left-color: #D69E36;
+}
+
+.featured-card .service-icon {
+    background: #FFF7DF;
+}
+
+/* =================================
    TR CONTAINER
-================================ */
+================================= */
 
-.tr-container{
-    width:90%;
-    max-width:1100px;
-    margin:20px auto;
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:20px;
+.tr-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
 }
 
+/* TR Cards */
 
-/* ================================
-   TR CARD
-================================ */
-
-.card{
-    background:#fff;
-    padding:22px;
-    border-radius:18px;
-    box-shadow:0 8px 25px rgba(0,0,0,.12);
-    transition:.35s;
-    border-top:5px solid #007bff;
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #E5EAF0;
+    border-top: 4px solid #2563EB;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
 }
 
-.card:hover{
-    transform:translateY(-10px);
-    box-shadow:0 15px 35px rgba(0,123,255,.25);
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
 }
 
-.card h2{
-    color:#0d47a1;
-    margin-bottom:10px;
+.card h2 {
+    color: #123B5D;
+    font-size: 17px;
+    margin-bottom: 15px;
 }
 
-.card p{
-    margin:8px 0;
-    color:#444;
+.card p {
+    color: #64748B;
+    font-size: 13px;
+    margin: 8px 0;
 }
 
+/* TR Button */
 
-/* ================================
-   BUTTON
-================================ */
-
-.btn{
-    display:inline-block;
-    margin-top:12px;
-    text-decoration:none;
-    color:#fff;
-    padding:12px 22px;
-    border-radius:10px;
-    background:linear-gradient(135deg,#0072ff,#00c6ff);
-    font-weight:600;
-    transition:.3s;
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 17px;
+    background: #123B5D;
+    color: white;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.btn:hover{
-    background:linear-gradient(135deg,#005bea,#00a8ff);
-    transform:scale(1.05);
+.btn:hover {
+    background: #2563EB;
 }
 
+/* =================================
+   ABOUT OWNER
+================================= */
 
-/* ================================
-   MAIN PAGE - FEE REFUND CARD
-================================ */
-
-.fee-refund-link{
-    width:90%;
-    max-width:1100px;
-    margin:35px auto;
+.about-owner {
+    margin: 45px 0;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #E5EAF0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
-.fee-refund-card{
-    display:flex;
-    align-items:center;
-    gap:20px;
-
-    padding:22px 25px;
-
-    background:#fff;
-
-    border-radius:18px;
-
-    text-decoration:none;
-
-    color:#222;
-
-    border-left:6px solid #007bff;
-
-    box-shadow:0 8px 25px rgba(0,0,0,.12);
-
-    transition:.3s;
+.owner-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
 }
 
-.fee-refund-card:hover{
-    transform:translateY(-5px);
-
-    box-shadow:
-        0 12px 30px rgba(0,123,255,.20);
+.owner-img {
+    width: 180px;
+    height: 210px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 4px solid #E0ECF8;
+    flex-shrink: 0;
 }
 
-.fee-refund-icon{
-    width:60px;
-    height:60px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    border-radius:15px;
-
-    background:linear-gradient(
-        135deg,
-        #0072ff,
-        #00c6ff
-    );
-
-    font-size:32px;
-
-    flex-shrink:0;
+.owner-info {
+    flex: 1;
 }
 
-.fee-refund-text{
-    flex:1;
+.owner-info h3 {
+    color: #123B5D;
+    font-size: 23px;
+    margin-bottom: 5px;
 }
 
-.fee-refund-text h2{
-    color:#0d47a1;
-    font-size:23px;
-    margin-bottom:5px;
+.owner-role {
+    color: #2563EB;
+    font-weight: 600;
+    margin-bottom: 15px;
 }
 
-.fee-refund-text p{
-    color:#666;
-    font-size:14px;
+.owner-info p {
+    font-size: 13px;
+    color: #64748B;
+    margin-bottom: 12px;
+    line-height: 1.8;
 }
 
-.fee-refund-arrow{
-    font-size:30px;
-    color:#007bff;
-    font-weight:bold;
+.owner-info ul {
+    list-style: none;
+    margin-top: 15px;
 }
 
-
-/* ================================
-   FEE REFUND PAGE
-================================ */
-
-.fee-page{
-    width:90%;
-    max-width:1100px;
-
-    margin:35px auto;
+.owner-info li {
+    margin-bottom: 9px;
+    font-size: 13px;
+    color: #475569;
 }
 
-
-/* Page Heading */
-
-.fee-page-header{
-    text-align:center;
-
-    background:#fff;
-
-    padding:25px;
-
-    border-radius:18px;
-
-    box-shadow:
-        0 8px 25px rgba(0,0,0,.10);
-
-    margin-bottom:25px;
+.owner-info a {
+    color: #2563EB;
+    font-weight: 600;
 }
 
-.fee-page-header h2{
-    color:#0d47a1;
+/* =================================
+   FOOTER
+================================= */
 
-    font-size:30px;
-
-    margin-bottom:8px;
+footer {
+    margin-top: 50px;
+    background: linear-gradient(135deg, #123B5D, #1E5578);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
 }
 
-.fee-page-header p{
-    color:#666;
-
-    font-size:15px;
+footer h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
 }
 
-
-/* PDF List */
-
-.fee-list{
-    display:flex;
-
-    flex-direction:column;
-
-    gap:18px;
+footer p {
+    font-size: 12px;
+    color: #DCEBFA;
+    margin: 5px 0;
 }
 
-
-/* PDF Card */
-
-.fee-pdf-card{
-    display:flex;
-
-    align-items:center;
-
-    gap:18px;
-
-    background:#fff;
-
-    padding:20px;
-
-    border-radius:18px;
-
-    border-left:5px solid #007bff;
-
-    box-shadow:
-        0 8px 25px rgba(0,0,0,.10);
-
-    transition:.3s;
+.back-top {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 17px;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 8px;
+    font-size: 12px;
+    transition: 0.3s;
 }
 
-.fee-pdf-card:hover{
-    transform:translateY(-5px);
-
-    box-shadow:
-        0 12px 30px rgba(0,123,255,.20);
+.back-top:hover {
+    background: white;
+    color: #123B5D;
 }
 
+/* =================================
+   EXISTING FEE REFUND PAGES
+   Preserve existing class names
+================================= */
 
-/* PDF Icon */
-
-.pdf-icon{
-    width:55px;
-
-    height:55px;
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    background:#eef5ff;
-
-    border-radius:12px;
-
-    font-size:30px;
-
-    flex-shrink:0;
+.fee-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
 }
 
-
-/* PDF Information */
-
-.pdf-info{
-    flex:1;
+.fee-page-header {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
 }
 
-.pdf-info h3{
-    color:#0d47a1;
-
-    font-size:18px;
-
-    margin-bottom:7px;
+.fee-page-header h2 {
+    color: #123B5D;
+    margin-bottom: 8px;
 }
 
-.pdf-info p{
-    color:#777;
-
-    font-size:14px;
+.fee-page-header p {
+    color: #64748B;
 }
 
+.fee-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
 
-/* PDF Buttons */
+.fee-pdf-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border-left: 5px solid #2563EB;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
 
-.pdf-buttons{
-    display:flex;
+.pdf-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EFF6FF;
+    border-radius: 12px;
+    font-size: 27px;
+    flex-shrink: 0;
+}
 
-    gap:8px;
+.pdf-info {
+    flex: 1;
+    min-width: 0;
+}
 
-    flex-shrink:0;
+.pdf-info h3 {
+    color: #123B5D;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.pdf-info p {
+    color: #64748B;
+    font-size: 13px;
+}
+
+.pdf-buttons {
+    display: flex;
+    gap: 8px;
 }
 
 .view-btn,
-.download-btn{
-    display:inline-block;
-
-    padding:10px 15px;
-
-    border-radius:9px;
-
-    text-decoration:none;
-
-    font-size:13px;
-
-    font-weight:600;
-
-    transition:.3s;
+.download-btn {
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.view-btn{
-    background:#eef5ff;
-
-    color:#0d47a1;
+.view-btn {
+    color: #123B5D;
+    background: #EFF6FF;
 }
 
-.view-btn:hover{
-    background:#d8e8ff;
+.download-btn {
+    color: white;
+    background: #2563EB;
 }
 
-.download-btn{
-    background:
-        linear-gradient(
-            135deg,
-            #0072ff,
-            #00c6ff
-        );
-
-    color:#fff;
+.view-btn:hover,
+.download-btn:hover {
+    opacity: 0.8;
 }
 
-.download-btn:hover{
-    transform:scale(1.04);
+.back-home {
+    text-align: center;
+    margin: 30px 0;
 }
 
-
-/* ================================
-   BACK TO HOME
-================================ */
-
-.back-home{
-    text-align:center;
-
-    margin:30px 0;
+.back-home a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #123B5D;
+    color: white;
+    border-radius: 8px;
 }
 
-.back-home a{
-    display:inline-block;
-
-    text-decoration:none;
-
-    color:#fff;
-
-    padding:12px 22px;
-
-    border-radius:10px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #0072ff,
-            #00c6ff
-        );
-
-    font-weight:600;
-
-    transition:.3s;
-}
-
-.back-home a:hover{
-    transform:scale(1.05);
-}
-
-
-/* ================================
-   ABOUT OWNER
-================================ */
-
-.about-owner{
-    background:#fff;
-
-    margin:40px auto;
-
-    max-width:900px;
-
-    padding:30px;
-
-    border-radius:12px;
-
-    box-shadow:
-        0 4px 12px rgba(0,0,0,.1);
-}
-
-.about-owner h2{
-    text-align:center;
-
-    color:#0d47a1;
-
-    margin-bottom:20px;
-}
-
-.owner-card{
-    display:flex;
-
-    align-items:center;
-
-    gap:25px;
-
-    flex-wrap:wrap;
-}
-
-.owner-img{
-    width:180px !important;
-
-    height:220px !important;
-
-    border-radius:12px !important;
-
-    object-fit:cover !important;
-
-    border:3px solid #1976d2 !important;
-
-    display:block;
-}
-
-.owner-info{
-    flex:1;
-}
-
-.owner-info h3{
-    color:#0d47a1;
-
-    margin-bottom:10px;
-}
-
-.owner-info p{
-    line-height:1.7;
-
-    margin-bottom:10px;
-}
-
-.owner-info ul{
-    margin-top:10px;
-
-    padding-left:20px;
-}
-
-.owner-info li{
-    margin-bottom:8px;
-}
-
-
-/* ================================
-   FOOTER
-================================ */
-
-footer{
-    margin-top:40px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #0f2027,
-            #203a43,
-            #2c5364
-        );
-
-    color:#fff;
-
-    text-align:center;
-
-    padding:22px;
-}
-
-
-/* ================================
-   TITLE
-================================ */
-
-.title{
-    font-family:'Cinzel',serif;
-
-    font-size:48px;
-
-    font-weight:800;
-
-    color:#ffffff;
-
-    letter-spacing:2px;
-
-    text-shadow:
-        2px 2px 6px rgba(0,0,0,.5);
-}
-
-
-/* ================================
-   MOBILE RESPONSIVE
-================================ */
-
-@media(max-width:768px){
-
-    header{
-        padding:15px;
-
-        gap:12px;
-    }
-
-    .profile-pic{
-        width:60px;
-
-        height:60px;
-    }
-
-    .title{
-        font-size:25px;
-
-        letter-spacing:1px;
-    }
-
-    .subtitle{
-        font-size:13px;
-    }
-
-
-    /* Fee Refund Main Card */
-
-    .fee-refund-card{
-        padding:17px;
-
-        gap:12px;
-    }
-
-    .fee-refund-icon{
-        width:50px;
-
-        height:50px;
-
-        font-size:26px;
-    }
-
-    .fee-refund-text h2{
-        font-size:19px;
-    }
-
-    .fee-refund-text p{
-        font-size:12px;
-    }
-
-    .fee-refund-arrow{
-        font-size:25px;
-    }
-
-
-    /* Fee Refund PDF */
-
-    .fee-pdf-card{
-        padding:15px;
-
-        gap:12px;
-
-        align-items:flex-start;
-    }
-
-    .pdf-icon{
-        width:45px;
-
-        height:45px;
-
-        font-size:24px;
-    }
-
-    .pdf-info h3{
-        font-size:15px;
-    }
-
-    .pdf-info p{
-        font-size:12px;
-    }
-
-    .pdf-buttons{
-        flex-direction:column;
-
-        gap:6px;
-    }
-
-    .view-btn,
-    .download-btn{
-        padding:8px 10px;
-
-        font-size:11px;
-
-        text-align:center;
-    }
-
-
-    /* Owner */
-
-    .owner-card{
-        flex-direction:column;
-
-        text-align:center;
-    }
-
-}
-
-
-/* Very Small Screens */
-
-@media(max-width:450px){
-
-    .fee-pdf-card{
-        flex-wrap:wrap;
-    }
-
-    .pdf-info{
-        min-width:0;
-    }
-
-    .pdf-buttons{
-        width:100%;
-
-        flex-direction:row;
-    }
-
-    .view-btn,
-    .download-btn{
-        flex:1;
-    }
-
-}
-
-/* ================================
-   WHATSAPP CHANNEL
-================================ */
-
-.whatsapp-link{
-    width:90%;
-    max-width:1100px;
-    margin:20px auto 35px;
-}
-
-.whatsapp-card{
-    display:flex;
-    align-items:center;
-    gap:20px;
-
-    padding:22px 25px;
-
-    background:#fff;
-
-    border-radius:18px;
-
-    text-decoration:none;
-    color:#222;
-
-    border-left:6px solid #25D366;
-
-    box-shadow:0 8px 25px rgba(0,0,0,.12);
-
-    transition:.3s;
-}
-
-.whatsapp-card:hover{
-    transform:translateY(-5px);
-
-    box-shadow:
-        0 12px 30px rgba(37,211,102,.22);
-}
-
-.whatsapp-icon{
-    width:60px;
-    height:60px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    border-radius:15px;
-
-    background:#25D366;
-
-    font-size:32px;
-
-    flex-shrink:0;
-}
-
-.whatsapp-text{
-    flex:1;
-}
-
-.whatsapp-text h2{
-    color:#128C7E;
-
-    font-size:22px;
-
-    margin-bottom:5px;
-}
-
-.whatsapp-text p{
-    color:#666;
-
-    font-size:14px;
-}
-
-.whatsapp-arrow{
-    font-size:30px;
-
-    color:#25D366;
-
-    font-weight:bold;
-}
-
-
-/* Mobile */
-
-@media(max-width:768px){
-
-    .whatsapp-card{
-        padding:17px;
-
-        gap:12px;
-    }
-
-    .whatsapp-icon{
-        width:50px;
-        height:50px;
-
-        font-size:26px;
-    }
-
-    .whatsapp-text h2{
-        font-size:18px;
-    }
-
-    .whatsapp-text p{
-        font-size:12px;
-    }
-
-    .whatsapp-arrow{
-        font-size:25px;
-    }
-
-}
-
-/*Back Button*/
+/* =================================
+   BACK BUTTON
+================================= */
 
 .back-navigation {
     padding: 15px 20px;
 }
 
 .back-btn {
-    background: #174a83;
+    background: #174A83;
     color: white;
     border: none;
     padding: 10px 22px;
     border-radius: 8px;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.3s;
 }
 
-.back-btn:hover {
-    background: #0d315a;
-    transform: translateX(-3px);
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .tr-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        width: 94%;
+    }
+
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 17px 12px;
+        gap: 12px;
+    }
+
+    .profile-pic {
+        width: 55px;
+        height: 55px;
+    }
+
+    .title {
+        font-size: 20px;
+        letter-spacing: 0;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .main-nav {
+        gap: 18px;
+        padding: 13px 5px;
+        flex-wrap: wrap;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 30px 18px;
+        margin-top: 20px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .section-heading {
+        font-size: 19px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .service-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .service-text h3 {
+        font-size: 15px;
+    }
+
+    .service-text p {
+        font-size: 11px;
+    }
+
+    .tr-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-owner {
+        padding: 22px 17px;
+    }
+
+    .owner-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .owner-img {
+        width: 150px;
+        height: 180px;
+    }
+
+    .owner-info h3 {
+        font-size: 21px;
+    }
+
+    .owner-info ul {
+        text-align: left;
+    }
+
+    .fee-pdf-card {
+        flex-wrap: wrap;
+    }
+
+    .pdf-buttons {
+        width: 100%;
+    }
+
+    .view-btn,
+    .download-btn {
+        flex: 1;
+        text-align: center;
+    }
+
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 450px) {
+
+    main {
+        width: 93%;
+    }
+
+    .title {
+        font-size: 16px;
+    }
+
+    .profile-pic {
+        width: 48px;
+        height: 48px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+    }
+
+    .notice {
+        font-size: 11px;
+        padding: 13px;
+    }
+
+    .service-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 23px;
+    }
+
+    .service-arrow {
+        font-size: 21px;
+    }
+
+    .pdf-info h3 {
+        font-size: 14px;
+    }
+
+    .pdf-buttons {
+        flex-direction: row;
+    }
+
 }
